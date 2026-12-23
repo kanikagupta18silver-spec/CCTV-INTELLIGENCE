@@ -2,6 +2,11 @@
 
 A runnable demonstration prototype for CCTV Intelligence.
 
+## Live Demo
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/kanikagupta18silver-spec/CCTV-INTELLIGENCE)
+
+> Note: Render free tier sleeps when idle and uses ephemeral SQLite storage (demo data re-seeds automatically on restart).
+
 ## Included 
 - FastAPI backend with SQLite persistence
 - Camera registry (create/list/update/disable)
