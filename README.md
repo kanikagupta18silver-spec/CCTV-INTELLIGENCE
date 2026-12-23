@@ -3,6 +3,8 @@
 A runnable demonstration prototype for CCTV Intelligence.
 
 ## Live Demo
+🔗 **[Open Live Dashboard](https://cctv-intelligence-tj90.onrender.com)** | **[API Docs (`/docs`)](https://cctv-intelligence-tj90.onrender.com/docs)**
+
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/kanikagupta18silver-spec/CCTV-INTELLIGENCE)
 
 > Note: Render free tier sleeps when idle and uses ephemeral SQLite storage (demo data re-seeds automatically on restart).
